@@ -101,4 +101,3 @@ jobs:
           name: Latest Build
           files: artifacts/*
           make_latest: true
-          
